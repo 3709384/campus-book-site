@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200">
+<title>课外读物 - 校园二手书交易网站</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-in">
+    <a class="logo" href="../index.html">校园<span>二手书</span></a>
+    <form class="search" action="list.html">
+      <input type="text" name="q" list="book-list" placeholder="在本页搜书名">
+      <datalist id="book-list">
+        <option value="高等数学（第七版）上册"></option>
+        <option value="数据结构（C语言版）"></option>
+        <option value="考研英语红宝书"></option>
+        <option value="大学物理学（第六版）"></option>
+        <option value="活着（余华）"></option>
+        <option value="经济学原理（微观经济学分册）"></option>
+        <option value="线性代数（同济第六版）"></option>
+        <option value="概率论与数理统计（浙大第四版）"></option>
+        <option value="大学英语综合教程（第四册）"></option>
+        <option value="计算机组成原理（唐朔飞）"></option>
+        <option value="操作系统概念（恐龙书）"></option>
+        <option value="计算机网络（谢希仁第七版）"></option>
+        <option value="数据库系统概论（王珊第五版）"></option>
+        <option value="C语言程序设计（谭浩强）"></option>
+        <option value="Java程序设计教程"></option>
+        <option value="离散数学及其应用"></option>
+        <option value="管理学原理（周三多）"></option>
+        <option value="会计学基础"></option>
+        <option value="考研数学复习全书（李永乐）"></option>
+        <option value="肖秀荣肖四肖八"></option>
+        <option value="考研英语真题详解（黄皮书）"></option>
+        <option value="408计算机学科专业基础综合复习全书"></option>
+        <option value="考研政治核心考案"></option>
+        <option value="考研数学历年真题解析"></option>
+        <option value="考研英语作文模板宝典"></option>
+        <option value="考研词汇闪过"></option>
+        <option value="三体（全三册）"></option>
+        <option value="平凡的世界（全三册）"></option>
+        <option value="围城（钱钟书）"></option>
+        <option value="红楼梦（人民文学版）"></option>
+        <option value="百年孤独（马尔克斯）"></option>
+        <option value="追风筝的人"></option>
+        <option value="解忧杂货店（东野圭吾）"></option>
+        <option value="小王子（中英双语）"></option>
+        <option value="月亮与六便士"></option>
+        <option value="挪威的森林（村上春树）"></option>
+        <option value="哈利·波特与魔法石"></option>
+        <option value="基督山伯爵（上下册）"></option>
+        <option value="读者合订本（2025年）"></option>
+        <option value="青年文摘合订本"></option>
+        <option value="意林合订本"></option>
+        <option value="国家地理中文版合集"></option>
+      </datalist>
+      <button type="submit">搜索</button>
+    </form>
+    <a class="btn-publish" href="publish.html">+ 发布闲置</a>
+  </div>
+</header>
+
+<nav class="main-nav">
+  <ul class="container">
+    <li><a href="../index.html">首页</a></li>
+    <li class="has-sub active current"><a href="list.html">图书分类 ▾</a>
+      <ul class="sub">
+        <li><a href="list-textbook.html">教材类</a></li>
+        <li><a href="list-kaoyan.html">考研类</a></li>
+        <li><a href="list-reading.html">课外读物</a></li>
+        <li><a href="list-novel.html">小说类</a></li>
+        <li><a href="list-magazine.html">杂志期刊</a></li>
+      </ul>
+    </li>
+    <li><a href="publish.html">发布闲置</a></li>
+    <li><a href="wanted.html">求购专区</a></li>
+    <li class="has-sub"><a href="user.html">个人中心 ▾</a>
+      <ul class="sub">
+        <li><a href="user.html#my-publish">我的发布</a></li>
+        <li><a href="user.html#my-orders">我的订单</a></li>
+        <li><a href="user.html#my-fav">我的收藏</a></li>
+      </ul>
+    </li>
+    <li><a href="help.html">帮助中心</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="container">
+    <h1 class="page-title">课外读物</h1>
+    <div class="layout">
+      <aside class="sidebar">
+        <h2>图书分类</h2>
+        <ul>
+          <li><a href="list.html">全部图书</a></li>
+          <li><a href="list-textbook.html">教材类</a></li>
+          <li><a href="list-kaoyan.html">考研类</a></li>
+          <li><a href="list-reading.html" class="on">课外读物</a></li>
+          <li><a href="list-novel.html">小说类</a></li>
+          <li><a href="list-magazine.html">杂志期刊</a></li>
+        </ul>
+        <h3 class="hot">成色说明</h3>
+        <ul class="hot">
+          <li>· 全新：未拆封</li>
+          <li>· 九成新：几乎无笔记</li>
+          <li>· 八成新：少量划线</li>
+          <li>· 七成新：笔记较多</li>
+        </ul>
+      </aside>
+
+      <section class="content">
+        <h2>课外读物 <small>共 2 本 · 点书名或封面查看详情</small></h2>
+        <div class="book-grid">
+          <article class="book-card" data-title="活着">
+            <a href="detail-reading.html#book-05"><img src="../images/cover5.jpg" alt="活着封面" width="304" height="190"></a>
+            <h3><a href="detail-reading.html#book-05">活着（余华）</a></h3>
+            <p class="meta">课外读物 · 九成新 · 卖家：文艺青年</p>
+            <div class="row"><span class="price">¥10</span><button class="fav" type="button">收藏</button></div>
+          </article>
+          <article class="book-card" data-title="小王子">
+            <a href="detail-reading.html#book-34"><img src="../images/cover34.jpg" alt="小王子封面" width="304" height="190"></a>
+            <h3><a href="detail-reading.html#book-34">小王子（中英双语）</a></h3>
+            <p class="meta">课外读物 · 九成新 · 卖家：翻译系小雨</p>
+            <div class="row"><span class="price">¥8</span><button class="fav" type="button">收藏</button></div>
+          </article>
+        </div>
+      </section>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>校园二手书交易网站 · 让每一本书都被认真读完</p>
+    <p>© <span>2026</span> Web编程基础课程作业 | <a href="help.html">帮助中心</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
